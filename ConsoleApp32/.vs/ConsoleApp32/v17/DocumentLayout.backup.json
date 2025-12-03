@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\RohanNCCLab\\ConsoleApp32\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D098D99-7899-4731-82E2-56F15EF366E1}|ConsoleApp32\\ConsoleApp32.csproj|e:\\rohanncclab\\consoleapp32\\consoleapp32\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D098D99-7899-4731-82E2-56F15EF366E1}|ConsoleApp32\\ConsoleApp32.csproj|solutionrelative:consoleapp32\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\ConsoleApp32\\ConsoleApp32\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp32\\Program.cs",
+              "ToolTip": "E:\\RohanNCCLab\\ConsoleApp32\\ConsoleApp32\\Program.cs",
+              "RelativeToolTip": "ConsoleApp32\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-15T11:44:06.757Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

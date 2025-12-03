@@ -1,0 +1,6 @@
+@CRUD_EF5_HostAddress = http://localhost:5267
+
+GET {{CRUD_EF5_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,17 @@
+﻿@model WebApp1ByRohan.Models.Student
+@{
+    ViewData["Title"] = "Student Details";
+}
+
+<h2>Student Details</h2>
+
+<div class="card">
+    <div class="card-body">
+        <p><strong>Student ID:</strong> @Model.StdID</p>
+        <p><strong>Name:</strong> @Model.Name</p>
+        <p><strong>Address:</strong> @Model.Address</p>
+        <p><strong>Faculty:</strong> @Model.Faculty</p>
+    </div>
+</div>
+
+<a href="@Url.Action("CreateStudent", "Home")" class="btn btn-secondary mt-3">Back to Create Student</a>

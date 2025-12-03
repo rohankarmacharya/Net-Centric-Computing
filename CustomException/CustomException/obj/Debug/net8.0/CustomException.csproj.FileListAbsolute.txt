@@ -1,0 +1,14 @@
+R:\NCCPractice\CustomException\CustomException\bin\Debug\net8.0\CustomException.exe
+R:\NCCPractice\CustomException\CustomException\bin\Debug\net8.0\CustomException.deps.json
+R:\NCCPractice\CustomException\CustomException\bin\Debug\net8.0\CustomException.runtimeconfig.json
+R:\NCCPractice\CustomException\CustomException\bin\Debug\net8.0\CustomException.dll
+R:\NCCPractice\CustomException\CustomException\bin\Debug\net8.0\CustomException.pdb
+R:\NCCPractice\CustomException\CustomException\obj\Debug\net8.0\CustomException.GeneratedMSBuildEditorConfig.editorconfig
+R:\NCCPractice\CustomException\CustomException\obj\Debug\net8.0\CustomException.AssemblyInfoInputs.cache
+R:\NCCPractice\CustomException\CustomException\obj\Debug\net8.0\CustomException.AssemblyInfo.cs
+R:\NCCPractice\CustomException\CustomException\obj\Debug\net8.0\CustomException.csproj.CoreCompileInputs.cache
+R:\NCCPractice\CustomException\CustomException\obj\Debug\net8.0\CustomException.dll
+R:\NCCPractice\CustomException\CustomException\obj\Debug\net8.0\refint\CustomException.dll
+R:\NCCPractice\CustomException\CustomException\obj\Debug\net8.0\CustomException.pdb
+R:\NCCPractice\CustomException\CustomException\obj\Debug\net8.0\CustomException.genruntimeconfig.cache
+R:\NCCPractice\CustomException\CustomException\obj\Debug\net8.0\ref\CustomException.dll

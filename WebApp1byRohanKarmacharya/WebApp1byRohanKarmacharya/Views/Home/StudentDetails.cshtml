@@ -1,0 +1,19 @@
+﻿@model WebApp1byRohanKarmacharya.Models.Student
+
+@{
+    ViewData["Title"] = "Student Details";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div>
+    <strong>Name:</strong> @Model.Name
+</div>
+<div>
+    <strong>Address:</strong> @Model.Address
+</div>
+<div>
+    <strong>Faculty:</strong> @Model.Faculty
+</div>
+
+<a href="@Url.Action("MyRazorPage", "Home")">Back to My Razor Page</a>

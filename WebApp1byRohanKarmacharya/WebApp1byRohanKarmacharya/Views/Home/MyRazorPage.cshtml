@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "My Razor Page";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<p>Current Date and Time: @ViewBag.CurrentDateTime</p>
+<p>Name: @ViewBag.Name</p>
+<p>Roll No: @ViewBag.RollNo</p>
+
+<h3>Multiplication Table of @ViewBag.RollNo + 1</h3>
+<p>@Html.Raw(ViewBag.MultiplicationTable)</p>

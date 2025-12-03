@@ -1,0 +1,15 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<h1>Welcome to WebApp7ByRohan</h1>
+
+@if (User.Identity.IsAuthenticated)
+{
+    <p>Welcome, @User.Identity.Name!</p>
+    <a href="/Account/Logout">Logout</a>
+}
+else
+{
+    <a href="/Account/Login">Login</a>
+}

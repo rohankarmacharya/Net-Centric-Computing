@@ -1,0 +1,14 @@
+R:\NCCPractice\Interface\Interface\bin\Debug\net8.0\Interface.exe
+R:\NCCPractice\Interface\Interface\bin\Debug\net8.0\Interface.deps.json
+R:\NCCPractice\Interface\Interface\bin\Debug\net8.0\Interface.runtimeconfig.json
+R:\NCCPractice\Interface\Interface\bin\Debug\net8.0\Interface.dll
+R:\NCCPractice\Interface\Interface\bin\Debug\net8.0\Interface.pdb
+R:\NCCPractice\Interface\Interface\obj\Debug\net8.0\Interface.GeneratedMSBuildEditorConfig.editorconfig
+R:\NCCPractice\Interface\Interface\obj\Debug\net8.0\Interface.AssemblyInfoInputs.cache
+R:\NCCPractice\Interface\Interface\obj\Debug\net8.0\Interface.AssemblyInfo.cs
+R:\NCCPractice\Interface\Interface\obj\Debug\net8.0\Interface.csproj.CoreCompileInputs.cache
+R:\NCCPractice\Interface\Interface\obj\Debug\net8.0\Interface.dll
+R:\NCCPractice\Interface\Interface\obj\Debug\net8.0\refint\Interface.dll
+R:\NCCPractice\Interface\Interface\obj\Debug\net8.0\Interface.pdb
+R:\NCCPractice\Interface\Interface\obj\Debug\net8.0\Interface.genruntimeconfig.cache
+R:\NCCPractice\Interface\Interface\obj\Debug\net8.0\ref\Interface.dll

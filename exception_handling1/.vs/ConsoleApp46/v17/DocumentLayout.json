@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "R:\\NCCPractice\\exception_handling1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB5FDCFA-2246-45CB-810B-F3F9A22A9026}|ConsoleApp46\\ConsoleApp46.csproj|r:\\nccpractice\\exception_handling1\\consoleapp46\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB5FDCFA-2246-45CB-810B-F3F9A22A9026}|ConsoleApp46\\ConsoleApp46.csproj|solutionrelative:consoleapp46\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "R:\\NCCPractice\\exception_handling1\\ConsoleApp46\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp46\\Program.cs",
+              "ToolTip": "R:\\NCCPractice\\exception_handling1\\ConsoleApp46\\Program.cs",
+              "RelativeToolTip": "ConsoleApp46\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T07:56:30.585Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

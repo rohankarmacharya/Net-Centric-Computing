@@ -1,0 +1,42 @@
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.exe
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.deps.json
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.runtimeconfig.json
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.dll
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.pdb
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.GeneratedMSBuildEditorConfig.editorconfig
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.AssemblyInfoInputs.cache
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.AssemblyInfo.cs
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.csproj.CoreCompileInputs.cache
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.dll
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\refint\ConsoleApp40.dll
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.pdb
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.genruntimeconfig.cache
+E:\RohanNCCLab\ConsoleApp40\ConsoleApp40\obj\Debug\net8.0\ref\ConsoleApp40.dll
+E:\NCCPractice\sealed class\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.exe
+E:\NCCPractice\sealed class\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.deps.json
+E:\NCCPractice\sealed class\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.runtimeconfig.json
+E:\NCCPractice\sealed class\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.dll
+E:\NCCPractice\sealed class\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.pdb
+E:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.GeneratedMSBuildEditorConfig.editorconfig
+E:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.AssemblyInfoInputs.cache
+E:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.AssemblyInfo.cs
+E:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.csproj.CoreCompileInputs.cache
+E:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.dll
+E:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\refint\ConsoleApp40.dll
+E:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.pdb
+E:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.genruntimeconfig.cache
+E:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ref\ConsoleApp40.dll
+R:\NCCPractice\sealed class\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.exe
+R:\NCCPractice\sealed class\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.deps.json
+R:\NCCPractice\sealed class\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.runtimeconfig.json
+R:\NCCPractice\sealed class\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.dll
+R:\NCCPractice\sealed class\ConsoleApp40\bin\Debug\net8.0\ConsoleApp40.pdb
+R:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.GeneratedMSBuildEditorConfig.editorconfig
+R:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.AssemblyInfoInputs.cache
+R:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.AssemblyInfo.cs
+R:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.csproj.CoreCompileInputs.cache
+R:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.dll
+R:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\refint\ConsoleApp40.dll
+R:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.pdb
+R:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ConsoleApp40.genruntimeconfig.cache
+R:\NCCPractice\sealed class\ConsoleApp40\obj\Debug\net8.0\ref\ConsoleApp40.dll

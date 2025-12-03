@@ -1,0 +1,14 @@
+R:\NCCPractice\jaggedArray\jaggedArray\bin\Debug\net8.0\jaggedArray.exe
+R:\NCCPractice\jaggedArray\jaggedArray\bin\Debug\net8.0\jaggedArray.deps.json
+R:\NCCPractice\jaggedArray\jaggedArray\bin\Debug\net8.0\jaggedArray.runtimeconfig.json
+R:\NCCPractice\jaggedArray\jaggedArray\bin\Debug\net8.0\jaggedArray.dll
+R:\NCCPractice\jaggedArray\jaggedArray\bin\Debug\net8.0\jaggedArray.pdb
+R:\NCCPractice\jaggedArray\jaggedArray\obj\Debug\net8.0\jaggedArray.GeneratedMSBuildEditorConfig.editorconfig
+R:\NCCPractice\jaggedArray\jaggedArray\obj\Debug\net8.0\jaggedArray.AssemblyInfoInputs.cache
+R:\NCCPractice\jaggedArray\jaggedArray\obj\Debug\net8.0\jaggedArray.AssemblyInfo.cs
+R:\NCCPractice\jaggedArray\jaggedArray\obj\Debug\net8.0\jaggedArray.csproj.CoreCompileInputs.cache
+R:\NCCPractice\jaggedArray\jaggedArray\obj\Debug\net8.0\jaggedArray.dll
+R:\NCCPractice\jaggedArray\jaggedArray\obj\Debug\net8.0\refint\jaggedArray.dll
+R:\NCCPractice\jaggedArray\jaggedArray\obj\Debug\net8.0\jaggedArray.pdb
+R:\NCCPractice\jaggedArray\jaggedArray\obj\Debug\net8.0\jaggedArray.genruntimeconfig.cache
+R:\NCCPractice\jaggedArray\jaggedArray\obj\Debug\net8.0\ref\jaggedArray.dll

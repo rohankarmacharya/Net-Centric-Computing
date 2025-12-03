@@ -1,0 +1,37 @@
+﻿@model WebApp5ByRohan.Models.Product
+
+<h2>Edit Product</h2>
+
+<form asp-action="Edit" method="post">
+    <div class="form-group">
+        <!-- Hidden field to store ProductId, this will not be visible to the user -->
+        <input type="hidden" asp-for="ProductId" />
+
+        <label for="Name">Name</label>
+        <input asp-for="Name" class="form-control" />
+        <!-- Display any validation error for Name -->
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label for="Price">Price</label>
+        <input asp-for="Price" class="form-control" />
+        <!-- Display any validation error for Price -->
+        <span asp-validation-for="Price" class="text-danger"></span>
+    </div>
+
+    <!-- Submit button to save the product -->
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>
+
+<!-- Display validation error summary if there are any errors -->
+<div>
+    <span asp-validation-summary="All" class="text-danger"></span>
+</div>
+
+<!-- Include client-side validation script -->
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

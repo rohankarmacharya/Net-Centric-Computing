@@ -1,0 +1,14 @@
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\bin\Debug\net8.0\ConsoleApp25.exe
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\bin\Debug\net8.0\ConsoleApp25.deps.json
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\bin\Debug\net8.0\ConsoleApp25.runtimeconfig.json
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\bin\Debug\net8.0\ConsoleApp25.dll
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\bin\Debug\net8.0\ConsoleApp25.pdb
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\obj\Debug\net8.0\ConsoleApp25.GeneratedMSBuildEditorConfig.editorconfig
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\obj\Debug\net8.0\ConsoleApp25.AssemblyInfoInputs.cache
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\obj\Debug\net8.0\ConsoleApp25.AssemblyInfo.cs
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\obj\Debug\net8.0\ConsoleApp25.csproj.CoreCompileInputs.cache
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\obj\Debug\net8.0\ConsoleApp25.dll
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\obj\Debug\net8.0\refint\ConsoleApp25.dll
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\obj\Debug\net8.0\ConsoleApp25.pdb
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\obj\Debug\net8.0\ConsoleApp25.genruntimeconfig.cache
+E:\RohanNCCLab\ConsoleApp25\ConsoleApp25\obj\Debug\net8.0\ref\ConsoleApp25.dll

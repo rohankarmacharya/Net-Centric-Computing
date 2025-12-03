@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\RohanNCCLab\\WebApp1ByRohan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|e:\\rohanncclab\\webapp1byrohan\\webapp1byrohan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|solutionrelative:webapp1byrohan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|e:\\rohanncclab\\webapp1byrohan\\webapp1byrohan\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|solutionrelative:webapp1byrohan\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|e:\\rohanncclab\\webapp1byrohan\\webapp1byrohan\\views\\home\\studentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|solutionrelative:webapp1byrohan\\views\\home\\studentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|e:\\rohanncclab\\webapp1byrohan\\webapp1byrohan\\views\\home\\createstudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|solutionrelative:webapp1byrohan\\views\\home\\createstudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|e:\\rohanncclab\\webapp1byrohan\\webapp1byrohan\\views\\home\\myrazorpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|solutionrelative:webapp1byrohan\\views\\home\\myrazorpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|e:\\rohanncclab\\webapp1byrohan\\webapp1byrohan\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|solutionrelative:webapp1byrohan\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|e:\\rohanncclab\\webapp1byrohan\\webapp1byrohan\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD139F9C-3853-4226-9272-1D76C4CD478A}|WebApp1ByRohan\\WebApp1ByRohan.csproj|solutionrelative:webapp1byrohan\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Program.cs",
+              "RelativeDocumentMoniker": "WebApp1ByRohan\\Program.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Program.cs",
+              "RelativeToolTip": "WebApp1ByRohan\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwB4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T11:23:22.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApp1ByRohan\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApp1ByRohan\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-01T11:28:58.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentDetails.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Views\\Home\\StudentDetails.cshtml",
+              "RelativeDocumentMoniker": "WebApp1ByRohan\\Views\\Home\\StudentDetails.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Views\\Home\\StudentDetails.cshtml",
+              "RelativeToolTip": "WebApp1ByRohan\\Views\\Home\\StudentDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-01T11:18:12.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateStudent.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Views\\Home\\CreateStudent.cshtml",
+              "RelativeDocumentMoniker": "WebApp1ByRohan\\Views\\Home\\CreateStudent.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Views\\Home\\CreateStudent.cshtml",
+              "RelativeToolTip": "WebApp1ByRohan\\Views\\Home\\CreateStudent.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-01T11:17:17.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyRazorPage.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Views\\Home\\MyRazorPage.cshtml",
+              "RelativeDocumentMoniker": "WebApp1ByRohan\\Views\\Home\\MyRazorPage.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Views\\Home\\MyRazorPage.cshtml",
+              "RelativeToolTip": "WebApp1ByRohan\\Views\\Home\\MyRazorPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-01T11:15:43.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApp1ByRohan\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApp1ByRohan\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAADwvzUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T11:13:52.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "WebApp1ByRohan\\Models\\Student.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1ByRohan\\WebApp1ByRohan\\Models\\Student.cs",
+              "RelativeToolTip": "WebApp1ByRohan\\Models\\Student.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T11:12:37.444Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+﻿@{
+    ViewData["Title"] = "Session State Example";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<p>Session value: @Context.Session.GetString("SessionKey")</p>

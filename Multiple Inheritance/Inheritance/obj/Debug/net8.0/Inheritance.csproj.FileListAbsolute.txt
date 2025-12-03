@@ -1,0 +1,42 @@
+E:\NCCPractice\Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.exe
+E:\NCCPractice\Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.deps.json
+E:\NCCPractice\Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.runtimeconfig.json
+E:\NCCPractice\Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.dll
+E:\NCCPractice\Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.pdb
+E:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+E:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.AssemblyInfoInputs.cache
+E:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.AssemblyInfo.cs
+E:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.csproj.CoreCompileInputs.cache
+E:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.dll
+E:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\refint\Inheritance.dll
+E:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.pdb
+E:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.genruntimeconfig.cache
+E:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\ref\Inheritance.dll
+R:\NCCPractice\Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.exe
+R:\NCCPractice\Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.deps.json
+R:\NCCPractice\Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.runtimeconfig.json
+R:\NCCPractice\Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.dll
+R:\NCCPractice\Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.pdb
+R:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+R:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.AssemblyInfoInputs.cache
+R:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.AssemblyInfo.cs
+R:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.csproj.CoreCompileInputs.cache
+R:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.dll
+R:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\refint\Inheritance.dll
+R:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.pdb
+R:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.genruntimeconfig.cache
+R:\NCCPractice\Inheritance\Inheritance\obj\Debug\net8.0\ref\Inheritance.dll
+R:\NCCPractice\Multiple Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.exe
+R:\NCCPractice\Multiple Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.deps.json
+R:\NCCPractice\Multiple Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.runtimeconfig.json
+R:\NCCPractice\Multiple Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.dll
+R:\NCCPractice\Multiple Inheritance\Inheritance\bin\Debug\net8.0\Inheritance.pdb
+R:\NCCPractice\Multiple Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+R:\NCCPractice\Multiple Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.AssemblyInfoInputs.cache
+R:\NCCPractice\Multiple Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.AssemblyInfo.cs
+R:\NCCPractice\Multiple Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.csproj.CoreCompileInputs.cache
+R:\NCCPractice\Multiple Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.dll
+R:\NCCPractice\Multiple Inheritance\Inheritance\obj\Debug\net8.0\refint\Inheritance.dll
+R:\NCCPractice\Multiple Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.pdb
+R:\NCCPractice\Multiple Inheritance\Inheritance\obj\Debug\net8.0\Inheritance.genruntimeconfig.cache
+R:\NCCPractice\Multiple Inheritance\Inheritance\obj\Debug\net8.0\ref\Inheritance.dll

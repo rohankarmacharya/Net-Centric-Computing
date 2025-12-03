@@ -1,0 +1,14 @@
+R:\NCCPractice\Linq\greater_descending\greater_descending\bin\Debug\net8.0\greater_descending.exe
+R:\NCCPractice\Linq\greater_descending\greater_descending\bin\Debug\net8.0\greater_descending.deps.json
+R:\NCCPractice\Linq\greater_descending\greater_descending\bin\Debug\net8.0\greater_descending.runtimeconfig.json
+R:\NCCPractice\Linq\greater_descending\greater_descending\bin\Debug\net8.0\greater_descending.dll
+R:\NCCPractice\Linq\greater_descending\greater_descending\bin\Debug\net8.0\greater_descending.pdb
+R:\NCCPractice\Linq\greater_descending\greater_descending\obj\Debug\net8.0\greater_descending.GeneratedMSBuildEditorConfig.editorconfig
+R:\NCCPractice\Linq\greater_descending\greater_descending\obj\Debug\net8.0\greater_descending.AssemblyInfoInputs.cache
+R:\NCCPractice\Linq\greater_descending\greater_descending\obj\Debug\net8.0\greater_descending.AssemblyInfo.cs
+R:\NCCPractice\Linq\greater_descending\greater_descending\obj\Debug\net8.0\greater_descending.csproj.CoreCompileInputs.cache
+R:\NCCPractice\Linq\greater_descending\greater_descending\obj\Debug\net8.0\greater_descending.dll
+R:\NCCPractice\Linq\greater_descending\greater_descending\obj\Debug\net8.0\refint\greater_descending.dll
+R:\NCCPractice\Linq\greater_descending\greater_descending\obj\Debug\net8.0\greater_descending.pdb
+R:\NCCPractice\Linq\greater_descending\greater_descending\obj\Debug\net8.0\greater_descending.genruntimeconfig.cache
+R:\NCCPractice\Linq\greater_descending\greater_descending\obj\Debug\net8.0\ref\greater_descending.dll

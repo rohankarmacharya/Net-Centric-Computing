@@ -1,0 +1,14 @@
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\bin\Debug\net8.0\ConsoleApp24.exe
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\bin\Debug\net8.0\ConsoleApp24.deps.json
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\bin\Debug\net8.0\ConsoleApp24.runtimeconfig.json
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\bin\Debug\net8.0\ConsoleApp24.dll
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\bin\Debug\net8.0\ConsoleApp24.pdb
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.GeneratedMSBuildEditorConfig.editorconfig
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.AssemblyInfoInputs.cache
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.AssemblyInfo.cs
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.csproj.CoreCompileInputs.cache
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.dll
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\obj\Debug\net8.0\refint\ConsoleApp24.dll
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.pdb
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\obj\Debug\net8.0\ConsoleApp24.genruntimeconfig.cache
+E:\RohanNCCLab\ConsoleApp24\ConsoleApp24\obj\Debug\net8.0\ref\ConsoleApp24.dll

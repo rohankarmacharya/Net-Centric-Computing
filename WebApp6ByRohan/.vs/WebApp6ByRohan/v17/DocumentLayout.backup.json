@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\RohanNCCLab\\WebApp6ByRohan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|e:\\rohanncclab\\webapp6byrohan\\webapp6byrohan\\controllers\\statemanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|solutionrelative:webapp6byrohan\\controllers\\statemanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|e:\\rohanncclab\\webapp6byrohan\\webapp6byrohan\\views\\statemanagement\\httpcontextstate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|solutionrelative:webapp6byrohan\\views\\statemanagement\\httpcontextstate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|e:\\rohanncclab\\webapp6byrohan\\webapp6byrohan\\views\\statemanagement\\statemanagementcontroller.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|solutionrelative:webapp6byrohan\\views\\statemanagement\\statemanagementcontroller.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|e:\\rohanncclab\\webapp6byrohan\\webapp6byrohan\\views\\statemanagement\\displaytempdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|solutionrelative:webapp6byrohan\\views\\statemanagement\\displaytempdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|e:\\rohanncclab\\webapp6byrohan\\webapp6byrohan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|solutionrelative:webapp6byrohan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|e:\\rohanncclab\\webapp6byrohan\\webapp6byrohan\\views\\statemanagement\\tempdatastate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|solutionrelative:webapp6byrohan\\views\\statemanagement\\tempdatastate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|e:\\rohanncclab\\webapp6byrohan\\webapp6byrohan\\views\\statemanagement\\sessionstate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|solutionrelative:webapp6byrohan\\views\\statemanagement\\sessionstate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|e:\\rohanncclab\\webapp6byrohan\\webapp6byrohan\\views\\statemanagement\\querystringstate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|solutionrelative:webapp6byrohan\\views\\statemanagement\\querystringstate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|e:\\rohanncclab\\webapp6byrohan\\webapp6byrohan\\views\\statemanagement\\cookiesstate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|solutionrelative:webapp6byrohan\\views\\statemanagement\\cookiesstate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|e:\\rohanncclab\\webapp6byrohan\\webapp6byrohan\\views\\statemanagement\\hiddenfieldstate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|solutionrelative:webapp6byrohan\\views\\statemanagement\\hiddenfieldstate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|e:\\rohanncclab\\webapp6byrohan\\webapp6byrohan\\views\\statemanagement\\displayquerystring.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51064571-94A7-4C1F-BBA2-84DB51E74302}|WebApp6ByRohan\\WebApp6ByRohan.csproj|solutionrelative:webapp6byrohan\\views\\statemanagement\\displayquerystring.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StateManagementController.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\StateManagementController.cshtml",
+              "RelativeDocumentMoniker": "WebApp6ByRohan\\Views\\StateManagement\\StateManagementController.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\StateManagementController.cshtml",
+              "RelativeToolTip": "WebApp6ByRohan\\Views\\StateManagement\\StateManagementController.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-02T10:47:42.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Program.cs",
+              "RelativeDocumentMoniker": "WebApp6ByRohan\\Program.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Program.cs",
+              "RelativeToolTip": "WebApp6ByRohan\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T10:26:04.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StateManagementController.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Controllers\\StateManagementController.cs",
+              "RelativeDocumentMoniker": "WebApp6ByRohan\\Controllers\\StateManagementController.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Controllers\\StateManagementController.cs",
+              "RelativeToolTip": "WebApp6ByRohan\\Controllers\\StateManagementController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T10:22:30.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DisplayTempData.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\DisplayTempData.cshtml",
+              "RelativeDocumentMoniker": "WebApp6ByRohan\\Views\\StateManagement\\DisplayTempData.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\DisplayTempData.cshtml",
+              "RelativeToolTip": "WebApp6ByRohan\\Views\\StateManagement\\DisplayTempData.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-02T10:24:14.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CookiesState.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\CookiesState.cshtml",
+              "RelativeDocumentMoniker": "WebApp6ByRohan\\Views\\StateManagement\\CookiesState.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\CookiesState.cshtml",
+              "RelativeToolTip": "WebApp6ByRohan\\Views\\StateManagement\\CookiesState.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-02T10:24:29.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HttpContextState.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\HttpContextState.cshtml",
+              "RelativeDocumentMoniker": "WebApp6ByRohan\\Views\\StateManagement\\HttpContextState.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\HttpContextState.cshtml",
+              "RelativeToolTip": "WebApp6ByRohan\\Views\\StateManagement\\HttpContextState.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-02T10:23:39.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QueryStringState.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\QueryStringState.cshtml",
+              "RelativeDocumentMoniker": "WebApp6ByRohan\\Views\\StateManagement\\QueryStringState.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\QueryStringState.cshtml",
+              "RelativeToolTip": "WebApp6ByRohan\\Views\\StateManagement\\QueryStringState.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-02T10:24:44.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SessionState.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\SessionState.cshtml",
+              "RelativeDocumentMoniker": "WebApp6ByRohan\\Views\\StateManagement\\SessionState.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\SessionState.cshtml",
+              "RelativeToolTip": "WebApp6ByRohan\\Views\\StateManagement\\SessionState.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-02T10:23:21.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TempDataState.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\TempDataState.cshtml",
+              "RelativeDocumentMoniker": "WebApp6ByRohan\\Views\\StateManagement\\TempDataState.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\TempDataState.cshtml",
+              "RelativeToolTip": "WebApp6ByRohan\\Views\\StateManagement\\TempDataState.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-02T10:23:56.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HiddenFieldState.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\HiddenFieldState.cshtml",
+              "RelativeDocumentMoniker": "WebApp6ByRohan\\Views\\StateManagement\\HiddenFieldState.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\HiddenFieldState.cshtml",
+              "RelativeToolTip": "WebApp6ByRohan\\Views\\StateManagement\\HiddenFieldState.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-02T10:25:16.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DisplayQueryString.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\DisplayQueryString.cshtml",
+              "RelativeDocumentMoniker": "WebApp6ByRohan\\Views\\StateManagement\\DisplayQueryString.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp6ByRohan\\WebApp6ByRohan\\Views\\StateManagement\\DisplayQueryString.cshtml",
+              "RelativeToolTip": "WebApp6ByRohan\\Views\\StateManagement\\DisplayQueryString.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-02T10:24:58.919Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

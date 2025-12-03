@@ -1,0 +1,109 @@
+[
+  {
+    "ContainingType": "WebApp6ByRohan.Controllers.StateManagementController",
+    "Method": "CookiesState",
+    "RelativePath": "api/StateManagement/cookies-state",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApp6ByRohan.Controllers.StateManagementController",
+    "Method": "DisplayQueryString",
+    "RelativePath": "api/StateManagement/display-querystring",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApp6ByRohan.Controllers.StateManagementController",
+    "Method": "DisplayTempData",
+    "RelativePath": "api/StateManagement/display-tempdata",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApp6ByRohan.Controllers.StateManagementController",
+    "Method": "HiddenFieldState",
+    "RelativePath": "api/StateManagement/hiddenfield-state",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApp6ByRohan.Controllers.StateManagementController",
+    "Method": "HttpContextState",
+    "RelativePath": "api/StateManagement/httpcontext-state",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApp6ByRohan.Controllers.StateManagementController",
+    "Method": "QueryStringState",
+    "RelativePath": "api/StateManagement/querystring-state",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApp6ByRohan.Controllers.StateManagementController",
+    "Method": "SessionState",
+    "RelativePath": "api/StateManagement/session-state",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApp6ByRohan.Controllers.StateManagementController",
+    "Method": "TempDataState",
+    "RelativePath": "api/StateManagement/tempdata-state",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApp6ByRohan.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[WebApp6ByRohan.WeatherForecast, WebApp6ByRohan, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

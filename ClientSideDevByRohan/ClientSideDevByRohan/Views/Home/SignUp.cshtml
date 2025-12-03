@@ -1,0 +1,101 @@
+﻿@model ClientSideDevByRohan.Models.SignUpViewModel
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-Up Form</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2>Sign Up Form</h2>
+    <h4>Rohan Karmacharya</h4>
+    <p>Roll No: 15</p>
+
+    <form id="signUpForm" method="post">
+        <div>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="Username" value="@Model.Username" />
+            <span class="error">@Html.ValidationMessageFor(model => model.Username)</span>
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="Email" value="@Model.Email" />
+            <span class="error">@Html.ValidationMessageFor(model => model.Email)</span>
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="Password" value="@Model.Password" />
+            <span class="error">@Html.ValidationMessageFor(model => model.Password)</span>
+        </div>
+        <div>
+            <label for="confirmPassword">Confirm Password:</label>
+            <input type="password" id="confirmPassword" name="ConfirmPassword" value="@Model.ConfirmPassword" />
+            <span class="error">@Html.ValidationMessageFor(model => model.ConfirmPassword)</span>
+        </div>
+        <button type="submit">Sign Up</button>
+    </form>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <p style="color:green;">@TempData["SuccessMessage"]</p>
+    }
+
+    <script>
+        $(document).ready(function () {
+            $("#signUpForm").submit(function (event) {
+                event.preventDefault();  // Prevent form submission
+                let isValid = true;
+
+                // Client-side validation using jQuery
+                $(".error").text("");  // Clear previous errors
+
+                // Username validation
+                let username = $("#username").val();
+                if (username === "") {
+                    $("#username").next(".error").text("Username is required.");
+                    isValid = false;
+                }
+
+                // Email validation
+                let email = $("#email").val();
+                var emailRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,6}$/;
+                if (email === "") {
+                    $("#email").next(".error").text("Email is required.");
+                    isValid = false;
+                } else if (!emailRegex.test(email)) {
+                    $("#email").next(".error").text("Please enter a valid email.");
+                    isValid = false;
+                }
+
+                // Password validation
+                let password = $("#password").val();
+                if (password === "") {
+                    $("#password").next(".error").text("Password is required.");
+                    isValid = false;
+                }
+
+                // Confirm password validation
+                let confirmPassword = $("#confirmPassword").val();
+                if (confirmPassword === "") {
+                    $("#confirmPassword").next(".error").text("Confirm Password is required.");
+                    isValid = false;
+                } else if (confirmPassword !== password) {
+                    $("#confirmPassword").next(".error").text("Passwords do not match.");
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    $("#signUpForm").submit();  // Proceed with form submission
+                }
+            });
+        });
+    </script>
+</body>
+</html>

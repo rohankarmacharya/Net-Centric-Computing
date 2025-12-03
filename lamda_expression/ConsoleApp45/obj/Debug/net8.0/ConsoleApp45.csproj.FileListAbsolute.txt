@@ -1,0 +1,14 @@
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\bin\Debug\net8.0\ConsoleApp45.exe
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\bin\Debug\net8.0\ConsoleApp45.deps.json
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\bin\Debug\net8.0\ConsoleApp45.runtimeconfig.json
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\bin\Debug\net8.0\ConsoleApp45.dll
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\bin\Debug\net8.0\ConsoleApp45.pdb
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\obj\Debug\net8.0\ConsoleApp45.GeneratedMSBuildEditorConfig.editorconfig
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\obj\Debug\net8.0\ConsoleApp45.AssemblyInfoInputs.cache
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\obj\Debug\net8.0\ConsoleApp45.AssemblyInfo.cs
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\obj\Debug\net8.0\ConsoleApp45.csproj.CoreCompileInputs.cache
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\obj\Debug\net8.0\ConsoleApp45.dll
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\obj\Debug\net8.0\refint\ConsoleApp45.dll
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\obj\Debug\net8.0\ConsoleApp45.pdb
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\obj\Debug\net8.0\ConsoleApp45.genruntimeconfig.cache
+E:\RohanNCCLab\ConsoleApp45\ConsoleApp45\obj\Debug\net8.0\ref\ConsoleApp45.dll

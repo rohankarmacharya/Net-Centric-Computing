@@ -1,0 +1,14 @@
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\bin\Debug\net8.0\ConsoleApp18.exe
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\bin\Debug\net8.0\ConsoleApp18.deps.json
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\bin\Debug\net8.0\ConsoleApp18.runtimeconfig.json
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\bin\Debug\net8.0\ConsoleApp18.dll
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\bin\Debug\net8.0\ConsoleApp18.pdb
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\obj\Debug\net8.0\ConsoleApp18.GeneratedMSBuildEditorConfig.editorconfig
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\obj\Debug\net8.0\ConsoleApp18.AssemblyInfoInputs.cache
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\obj\Debug\net8.0\ConsoleApp18.AssemblyInfo.cs
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\obj\Debug\net8.0\ConsoleApp18.csproj.CoreCompileInputs.cache
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\obj\Debug\net8.0\ConsoleApp18.dll
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\obj\Debug\net8.0\refint\ConsoleApp18.dll
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\obj\Debug\net8.0\ConsoleApp18.pdb
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\obj\Debug\net8.0\ConsoleApp18.genruntimeconfig.cache
+E:\RohanNCCLab\ConsoleApp18\ConsoleApp18\obj\Debug\net8.0\ref\ConsoleApp18.dll

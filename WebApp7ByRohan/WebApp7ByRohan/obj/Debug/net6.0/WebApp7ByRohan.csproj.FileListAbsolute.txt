@@ -1,0 +1,7 @@
+C:\Users\rohan\source\repos\WebApp7ByRohan\WebApp7ByRohan\obj\Debug\net6.0\WebApp7ByRohan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rohan\source\repos\WebApp7ByRohan\WebApp7ByRohan\obj\Debug\net6.0\WebApp7ByRohan.AssemblyInfoInputs.cache
+C:\Users\rohan\source\repos\WebApp7ByRohan\WebApp7ByRohan\obj\Debug\net6.0\WebApp7ByRohan.AssemblyInfo.cs
+C:\Users\rohan\source\repos\WebApp7ByRohan\WebApp7ByRohan\obj\Debug\net6.0\WebApp7ByRohan.csproj.CoreCompileInputs.cache
+C:\Users\rohan\source\repos\WebApp7ByRohan\WebApp7ByRohan\obj\Debug\net6.0\WebApp7ByRohan.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\rohan\source\repos\WebApp7ByRohan\WebApp7ByRohan\obj\Debug\net6.0\WebApp7ByRohan.RazorAssemblyInfo.cache
+C:\Users\rohan\source\repos\WebApp7ByRohan\WebApp7ByRohan\obj\Debug\net6.0\WebApp7ByRohan.RazorAssemblyInfo.cs

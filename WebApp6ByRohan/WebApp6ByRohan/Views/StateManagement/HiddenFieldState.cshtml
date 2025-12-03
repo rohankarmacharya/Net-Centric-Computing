@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "Hidden Field Example";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form method="post">
+    <input type="hidden" name="hiddenFieldData" value="@ViewBag.HiddenFieldValue" />
+    <button type="submit">Submit Hidden Field</button>
+</form>
+
+<p>Hidden Field Value: @ViewBag.HiddenFieldValue</p>

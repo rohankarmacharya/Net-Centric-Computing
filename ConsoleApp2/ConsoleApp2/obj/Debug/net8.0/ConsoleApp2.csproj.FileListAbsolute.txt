@@ -1,0 +1,14 @@
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.exe
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.deps.json
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.runtimeconfig.json
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.dll
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.pdb
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.GeneratedMSBuildEditorConfig.editorconfig
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.AssemblyInfoInputs.cache
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.AssemblyInfo.cs
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.csproj.CoreCompileInputs.cache
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.dll
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\refint\ConsoleApp2.dll
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.pdb
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.genruntimeconfig.cache
+E:\RohanNCCLab\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ref\ConsoleApp2.dll

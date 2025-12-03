@@ -1,0 +1,7 @@
+E:\RohanNCCLab\ClientSideDevByRohan\ClientSideDevByRohan\obj\Debug\net8.0\ClientSideDevByRohan.GeneratedMSBuildEditorConfig.editorconfig
+E:\RohanNCCLab\ClientSideDevByRohan\ClientSideDevByRohan\obj\Debug\net8.0\ClientSideDevByRohan.AssemblyInfoInputs.cache
+E:\RohanNCCLab\ClientSideDevByRohan\ClientSideDevByRohan\obj\Debug\net8.0\ClientSideDevByRohan.AssemblyInfo.cs
+E:\RohanNCCLab\ClientSideDevByRohan\ClientSideDevByRohan\obj\Debug\net8.0\ClientSideDevByRohan.csproj.CoreCompileInputs.cache
+E:\RohanNCCLab\ClientSideDevByRohan\ClientSideDevByRohan\obj\Debug\net8.0\ClientSideDevByRohan.MvcApplicationPartsAssemblyInfo.cache
+E:\RohanNCCLab\ClientSideDevByRohan\ClientSideDevByRohan\obj\Debug\net8.0\ClientSideDevByRohan.RazorAssemblyInfo.cache
+E:\RohanNCCLab\ClientSideDevByRohan\ClientSideDevByRohan\obj\Debug\net8.0\ClientSideDevByRohan.RazorAssemblyInfo.cs

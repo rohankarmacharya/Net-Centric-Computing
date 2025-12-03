@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\RohanNCCLab\\ConsoleApp3ByRohan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9C8D2C5-44CE-4E17-9F55-EFEA31EDD2A6}|ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj|e:\\rohanncclab\\consoleapp3byrohan\\consoleapp3byrohan\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9C8D2C5-44CE-4E17-9F55-EFEA31EDD2A6}|ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj|solutionrelative:consoleapp3byrohan\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9C8D2C5-44CE-4E17-9F55-EFEA31EDD2A6}|ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj|e:\\rohanncclab\\consoleapp3byrohan\\consoleapp3byrohan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9C8D2C5-44CE-4E17-9F55-EFEA31EDD2A6}|ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj|solutionrelative:consoleapp3byrohan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9C8D2C5-44CE-4E17-9F55-EFEA31EDD2A6}|ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj|e:\\rohanncclab\\consoleapp3byrohan\\consoleapp3byrohan\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9C8D2C5-44CE-4E17-9F55-EFEA31EDD2A6}|ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj|solutionrelative:consoleapp3byrohan\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9C8D2C5-44CE-4E17-9F55-EFEA31EDD2A6}|ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj|e:\\rohanncclab\\consoleapp3byrohan\\consoleapp3byrohan\\consoleapp3byrohan.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E9C8D2C5-44CE-4E17-9F55-EFEA31EDD2A6}|ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj|solutionrelative:consoleapp3byrohan\\consoleapp3byrohan.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\ConsoleApp3ByRohan\\ConsoleApp3ByRohan\\DbContext.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3ByRohan\\DbContext.cs",
+              "ToolTip": "E:\\RohanNCCLab\\ConsoleApp3ByRohan\\ConsoleApp3ByRohan\\DbContext.cs",
+              "RelativeToolTip": "ConsoleApp3ByRohan\\DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T15:31:11.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\ConsoleApp3ByRohan\\ConsoleApp3ByRohan\\Product.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3ByRohan\\Product.cs",
+              "ToolTip": "E:\\RohanNCCLab\\ConsoleApp3ByRohan\\ConsoleApp3ByRohan\\Product.cs",
+              "RelativeToolTip": "ConsoleApp3ByRohan\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T15:30:25.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConsoleApp3ByRohan.csproj",
+              "DocumentMoniker": "E:\\RohanNCCLab\\ConsoleApp3ByRohan\\ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj",
+              "ToolTip": "E:\\RohanNCCLab\\ConsoleApp3ByRohan\\ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj",
+              "RelativeToolTip": "ConsoleApp3ByRohan\\ConsoleApp3ByRohan.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-02-01T15:30:06.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\ConsoleApp3ByRohan\\ConsoleApp3ByRohan\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3ByRohan\\Program.cs",
+              "ToolTip": "E:\\RohanNCCLab\\ConsoleApp3ByRohan\\ConsoleApp3ByRohan\\Program.cs",
+              "RelativeToolTip": "ConsoleApp3ByRohan\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwIIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T15:28:08.674Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

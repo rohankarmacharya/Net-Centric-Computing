@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\RohanNCCLab\\WebApiByRohan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|e:\\rohanncclab\\webapibyrohan\\webapibyrohan\\data\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|solutionrelative:webapibyrohan\\data\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|e:\\rohanncclab\\webapibyrohan\\webapibyrohan\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|solutionrelative:webapibyrohan\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|e:\\rohanncclab\\webapibyrohan\\webapibyrohan\\data\\applicationdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|solutionrelative:webapibyrohan\\data\\applicationdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|e:\\rohanncclab\\webapibyrohan\\webapibyrohan\\models\\product .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|solutionrelative:webapibyrohan\\models\\product .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|e:\\rohanncclab\\webapibyrohan\\webapibyrohan\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|solutionrelative:webapibyrohan\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|e:\\rohanncclab\\webapibyrohan\\webapibyrohan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|solutionrelative:webapibyrohan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|e:\\rohanncclab\\webapibyrohan\\webapibyrohan\\migrations\\20250202092338_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89D3BC28-D63E-4CD5-ACF8-84B774A27BE8}|WebApiByRohan\\WebApiByRohan.csproj|solutionrelative:webapibyrohan\\migrations\\20250202092338_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Data\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "WebApiByRohan\\Data\\ProductRepository.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Data\\ProductRepository.cs",
+              "RelativeToolTip": "WebApiByRohan\\Data\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T09:32:56.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "WebApiByRohan\\Controllers\\ProductsController.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "WebApiByRohan\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAkwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T09:23:05.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiByRohan\\Program.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Program.cs",
+              "RelativeToolTip": "WebApiByRohan\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T09:22:48.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApiByRohan\\appsettings.json",
+              "ToolTip": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\appsettings.json",
+              "RelativeToolTip": "WebApiByRohan\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-02T09:22:14.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext .cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Data\\ApplicationDbContext .cs",
+              "RelativeDocumentMoniker": "WebApiByRohan\\Data\\ApplicationDbContext .cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Data\\ApplicationDbContext .cs",
+              "RelativeToolTip": "WebApiByRohan\\Data\\ApplicationDbContext .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T09:22:00.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product .cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Models\\Product .cs",
+              "RelativeDocumentMoniker": "WebApiByRohan\\Models\\Product .cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Models\\Product .cs",
+              "RelativeToolTip": "WebApiByRohan\\Models\\Product .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T09:21:31.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250202092338_InitialCreate.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Migrations\\20250202092338_InitialCreate.cs",
+              "RelativeDocumentMoniker": "WebApiByRohan\\Migrations\\20250202092338_InitialCreate.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApiByRohan\\WebApiByRohan\\Migrations\\20250202092338_InitialCreate.cs",
+              "RelativeToolTip": "WebApiByRohan\\Migrations\\20250202092338_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T09:23:38.652Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

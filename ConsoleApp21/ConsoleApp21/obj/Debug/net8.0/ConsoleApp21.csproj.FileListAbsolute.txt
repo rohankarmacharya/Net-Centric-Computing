@@ -1,0 +1,14 @@
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\obj\Debug\net8.0\ConsoleApp21.GeneratedMSBuildEditorConfig.editorconfig
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\obj\Debug\net8.0\ConsoleApp21.AssemblyInfoInputs.cache
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\obj\Debug\net8.0\ConsoleApp21.AssemblyInfo.cs
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\obj\Debug\net8.0\ConsoleApp21.csproj.CoreCompileInputs.cache
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\bin\Debug\net8.0\ConsoleApp21.exe
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\bin\Debug\net8.0\ConsoleApp21.deps.json
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\bin\Debug\net8.0\ConsoleApp21.runtimeconfig.json
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\bin\Debug\net8.0\ConsoleApp21.dll
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\bin\Debug\net8.0\ConsoleApp21.pdb
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\obj\Debug\net8.0\ConsoleApp21.dll
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\obj\Debug\net8.0\refint\ConsoleApp21.dll
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\obj\Debug\net8.0\ConsoleApp21.pdb
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\obj\Debug\net8.0\ConsoleApp21.genruntimeconfig.cache
+E:\RohanNCCLab\ConsoleApp21\ConsoleApp21\obj\Debug\net8.0\ref\ConsoleApp21.dll

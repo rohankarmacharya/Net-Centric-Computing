@@ -1,0 +1,9 @@
+﻿@model WebApp4ByRohan.Models.Product
+
+<h2>Product Details</h2>
+
+<div>
+    <h4>@Model.Name</h4>
+    <p>Price: @Model.Price</p>
+    <a href="@Url.Action("Index", "Product")">Back to List</a>
+</div>

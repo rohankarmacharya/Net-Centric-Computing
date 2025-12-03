@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rohan\\source\\repos\\CRUD_EF5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{834CF8C0-1C5C-4A88-AE6A-0FF18B61434B}|CRUD_EF5\\CRUD_EF5.csproj|c:\\users\\rohan\\source\\repos\\crud_ef5\\crud_ef5\\programinhere\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834CF8C0-1C5C-4A88-AE6A-0FF18B61434B}|CRUD_EF5\\CRUD_EF5.csproj|solutionrelative:crud_ef5\\programinhere\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\source\\repos\\CRUD_EF5\\CRUD_EF5\\ProgramInHere\\Program.cs",
+              "RelativeDocumentMoniker": "CRUD_EF5\\ProgramInHere\\Program.cs",
+              "ToolTip": "C:\\Users\\rohan\\source\\repos\\CRUD_EF5\\CRUD_EF5\\ProgramInHere\\Program.cs",
+              "RelativeToolTip": "CRUD_EF5\\ProgramInHere\\Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAcwEQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T10:38:41.097Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

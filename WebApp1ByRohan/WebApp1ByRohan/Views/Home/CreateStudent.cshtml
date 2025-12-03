@@ -1,0 +1,38 @@
+﻿@model WebApp1ByRohan.Models.Student
+@{
+    ViewData["Title"] = "Create Student";
+}
+
+<h2>Create Student Record</h2>
+
+<form asp-action="CreateStudent" method="post">
+    <!-- Display Validation Errors at the Top of the Form -->
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div class="form-group">
+        <label asp-for="StdID" class="control-label"></label>
+        <input asp-for="StdID" class="form-control" />
+        <span asp-validation-for="StdID" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Name" class="control-label"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Address" class="control-label"></label>
+        <input asp-for="Address" class="form-control" />
+        <span asp-validation-for="Address" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Faculty" class="control-label"></label>
+        <input asp-for="Faculty" class="form-control" />
+        <span asp-validation-for="Faculty" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

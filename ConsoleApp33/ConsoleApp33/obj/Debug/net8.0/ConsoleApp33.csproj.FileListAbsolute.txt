@@ -1,0 +1,14 @@
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\bin\Debug\net8.0\ConsoleApp33.exe
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\bin\Debug\net8.0\ConsoleApp33.deps.json
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\bin\Debug\net8.0\ConsoleApp33.runtimeconfig.json
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\bin\Debug\net8.0\ConsoleApp33.dll
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\bin\Debug\net8.0\ConsoleApp33.pdb
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\obj\Debug\net8.0\ConsoleApp33.GeneratedMSBuildEditorConfig.editorconfig
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\obj\Debug\net8.0\ConsoleApp33.AssemblyInfoInputs.cache
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\obj\Debug\net8.0\ConsoleApp33.AssemblyInfo.cs
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\obj\Debug\net8.0\ConsoleApp33.csproj.CoreCompileInputs.cache
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\obj\Debug\net8.0\ConsoleApp33.dll
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\obj\Debug\net8.0\refint\ConsoleApp33.dll
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\obj\Debug\net8.0\ConsoleApp33.pdb
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\obj\Debug\net8.0\ConsoleApp33.genruntimeconfig.cache
+E:\RohanNCCLab\ConsoleApp33\ConsoleApp33\obj\Debug\net8.0\ref\ConsoleApp33.dll

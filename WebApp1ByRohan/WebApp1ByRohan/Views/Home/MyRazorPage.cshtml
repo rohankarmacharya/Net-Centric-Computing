@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "My Razor Page";
+    int rollNoPlusOne = ViewBag.RollNo + 1;  // Calculate rollNo + 1 here
+}
+
+<h2>My Razor Page</h2>
+
+<p>Current Date & Time: @ViewBag.CurrentDateTime</p>
+<p>Name: @ViewBag.Name</p>
+<p>Roll No: @ViewBag.RollNo</p>
+
+<h3>Multiplication Table of @rollNoPlusOne</h3>
+<ul>
+    @for (int i = 1; i <= 10; i++)
+    {
+        <li>@rollNoPlusOne x @i = @(rollNoPlusOne * i)</li>
+    }
+</ul>

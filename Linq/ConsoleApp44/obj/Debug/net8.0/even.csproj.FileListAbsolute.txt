@@ -1,0 +1,14 @@
+R:\NCCPractice\Linq\ConsoleApp44\bin\Debug\net8.0\even.exe
+R:\NCCPractice\Linq\ConsoleApp44\bin\Debug\net8.0\even.deps.json
+R:\NCCPractice\Linq\ConsoleApp44\bin\Debug\net8.0\even.runtimeconfig.json
+R:\NCCPractice\Linq\ConsoleApp44\bin\Debug\net8.0\even.dll
+R:\NCCPractice\Linq\ConsoleApp44\bin\Debug\net8.0\even.pdb
+R:\NCCPractice\Linq\ConsoleApp44\obj\Debug\net8.0\even.GeneratedMSBuildEditorConfig.editorconfig
+R:\NCCPractice\Linq\ConsoleApp44\obj\Debug\net8.0\even.AssemblyInfoInputs.cache
+R:\NCCPractice\Linq\ConsoleApp44\obj\Debug\net8.0\even.AssemblyInfo.cs
+R:\NCCPractice\Linq\ConsoleApp44\obj\Debug\net8.0\even.csproj.CoreCompileInputs.cache
+R:\NCCPractice\Linq\ConsoleApp44\obj\Debug\net8.0\even.dll
+R:\NCCPractice\Linq\ConsoleApp44\obj\Debug\net8.0\refint\even.dll
+R:\NCCPractice\Linq\ConsoleApp44\obj\Debug\net8.0\even.pdb
+R:\NCCPractice\Linq\ConsoleApp44\obj\Debug\net8.0\even.genruntimeconfig.cache
+R:\NCCPractice\Linq\ConsoleApp44\obj\Debug\net8.0\ref\even.dll

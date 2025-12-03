@@ -1,0 +1,255 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\WebApp7ByRohan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\views\\account\\acessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\views\\account\\acessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\webapp7byrohan.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\webapp7byrohan.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|e:\\webapp7byrohan\\webapp7byrohan\\webapp7byrohan.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AA7E926A-177C-4FF5-9F7D-C0B247367870}|WebApp7ByRohan\\WebApp7ByRohan.csproj|solutionrelative:webapp7byrohan\\webapp7byrohan.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AcessDenied.cshtml",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Account\\AcessDenied.cshtml",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Views\\Account\\AcessDenied.cshtml",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Account\\AcessDenied.cshtml",
+              "RelativeToolTip": "WebApp7ByRohan\\Views\\Account\\AcessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-01T12:50:58.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebApp7ByRohan\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T12:50:12.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApp7ByRohan\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-01T12:40:54.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "WebApp7ByRohan\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-01T12:51:17.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApp7ByRohan\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-01T12:40:40.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "WebApp7ByRohan\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-01T12:50:30.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Program.cs",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Program.cs",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Program.cs",
+              "RelativeToolTip": "WebApp7ByRohan\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T12:27:23.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WebApp7ByRohan",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\WebApp7ByRohan.csproj",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\WebApp7ByRohan.csproj",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\WebApp7ByRohan.csproj",
+              "RelativeToolTip": "WebApp7ByRohan\\WebApp7ByRohan.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-01T12:36:30.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Views\\Account\\Login.cshtml",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "WebApp7ByRohan\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-01T12:26:33.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApp7ByRohan\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T12:26:54.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "WebApp7ByRohan\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T12:26:10.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WebApp7ByRohan.csproj",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\WebApp7ByRohan.csproj",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\WebApp7ByRohan.csproj",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\WebApp7ByRohan.csproj",
+              "RelativeToolTip": "WebApp7ByRohan\\WebApp7ByRohan.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-01T12:36:45.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebApp7ByRohan\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-01T12:41:06.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebApp7ByRohan\\Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\WebApp7ByRohan\\WebApp7ByRohan\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebApp7ByRohan\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-01T12:41:16.423Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

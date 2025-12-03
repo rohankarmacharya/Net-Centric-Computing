@@ -1,0 +1,23 @@
+﻿@model WebApp3ByRohan.Models.Product
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Product</title>
+</head>
+<body>
+    <h2>Delete Product</h2>
+    <div>
+        <p>Are you sure you want to delete the following product?</p>
+        <strong>Name:</strong> @Model.Name <br />
+        <strong>Price:</strong> @Model.Price
+    </div>
+    <form method="post">
+        <button type="submit">Delete</button>
+        <a href="@Url.Action("Index", "Product")">Cancel</a>
+    </form>
+</body>
+</html>

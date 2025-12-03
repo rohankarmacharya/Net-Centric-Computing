@@ -1,0 +1,14 @@
+R:\NCCPractice\Linq\prime\prime\bin\Debug\net8.0\prime.exe
+R:\NCCPractice\Linq\prime\prime\bin\Debug\net8.0\prime.deps.json
+R:\NCCPractice\Linq\prime\prime\bin\Debug\net8.0\prime.runtimeconfig.json
+R:\NCCPractice\Linq\prime\prime\bin\Debug\net8.0\prime.dll
+R:\NCCPractice\Linq\prime\prime\bin\Debug\net8.0\prime.pdb
+R:\NCCPractice\Linq\prime\prime\obj\Debug\net8.0\prime.GeneratedMSBuildEditorConfig.editorconfig
+R:\NCCPractice\Linq\prime\prime\obj\Debug\net8.0\prime.AssemblyInfoInputs.cache
+R:\NCCPractice\Linq\prime\prime\obj\Debug\net8.0\prime.AssemblyInfo.cs
+R:\NCCPractice\Linq\prime\prime\obj\Debug\net8.0\prime.csproj.CoreCompileInputs.cache
+R:\NCCPractice\Linq\prime\prime\obj\Debug\net8.0\prime.dll
+R:\NCCPractice\Linq\prime\prime\obj\Debug\net8.0\refint\prime.dll
+R:\NCCPractice\Linq\prime\prime\obj\Debug\net8.0\prime.pdb
+R:\NCCPractice\Linq\prime\prime\obj\Debug\net8.0\prime.genruntimeconfig.cache
+R:\NCCPractice\Linq\prime\prime\obj\Debug\net8.0\ref\prime.dll

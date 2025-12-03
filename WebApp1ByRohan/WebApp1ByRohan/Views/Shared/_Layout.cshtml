@@ -1,0 +1,14 @@
+﻿<ul class="navbar-nav">
+    <li class="nav-item">
+        <a class="nav-link @(ViewContext.RouteData.Values["action"].ToString() == "MyRazorPage" ? "active" : "")"
+           asp-controller="Home" asp-action="MyRazorPage">
+            MyRazorPage
+        </a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link @(ViewContext.RouteData.Values["action"].ToString() == "CreateStudent" ? "active" : "")"
+           asp-controller="Home" asp-action="CreateStudent">
+            Create Student Record
+        </a>
+    </li>
+</ul>

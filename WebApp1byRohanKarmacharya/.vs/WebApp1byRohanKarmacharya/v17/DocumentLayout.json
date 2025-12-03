@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|e:\\rohanncclab\\webapp1byrohankarmacharya\\webapp1byrohankarmacharya\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|solutionrelative:webapp1byrohankarmacharya\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|e:\\rohanncclab\\webapp1byrohankarmacharya\\webapp1byrohankarmacharya\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|solutionrelative:webapp1byrohankarmacharya\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|e:\\rohanncclab\\webapp1byrohankarmacharya\\webapp1byrohankarmacharya\\views\\home\\studentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|solutionrelative:webapp1byrohankarmacharya\\views\\home\\studentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|e:\\rohanncclab\\webapp1byrohankarmacharya\\webapp1byrohankarmacharya\\views\\home\\myrazorpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|solutionrelative:webapp1byrohankarmacharya\\views\\home\\myrazorpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|e:\\rohanncclab\\webapp1byrohankarmacharya\\webapp1byrohankarmacharya\\views\\home\\createstudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|solutionrelative:webapp1byrohankarmacharya\\views\\home\\createstudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|e:\\rohanncclab\\webapp1byrohankarmacharya\\webapp1byrohankarmacharya\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|solutionrelative:webapp1byrohankarmacharya\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|e:\\rohanncclab\\webapp1byrohankarmacharya\\webapp1byrohankarmacharya\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|solutionrelative:webapp1byrohankarmacharya\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|e:\\rohanncclab\\webapp1byrohankarmacharya\\webapp1byrohankarmacharya\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|solutionrelative:webapp1byrohankarmacharya\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|e:\\rohanncclab\\webapp1byrohankarmacharya\\webapp1byrohankarmacharya\\webapp1byrohankarmacharya.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{E5DD9449-4294-4470-B638-9BAB19B783F4}|WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj|solutionrelative:webapp1byrohankarmacharya\\webapp1byrohankarmacharya.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApp1byRohanKarmacharya\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApp1byRohanKarmacharya\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-01T14:53:43.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentDetails.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Views\\Home\\StudentDetails.cshtml",
+              "RelativeDocumentMoniker": "WebApp1byRohanKarmacharya\\Views\\Home\\StudentDetails.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Views\\Home\\StudentDetails.cshtml",
+              "RelativeToolTip": "WebApp1byRohanKarmacharya\\Views\\Home\\StudentDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-01T14:52:12.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateStudent.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Views\\Home\\CreateStudent.cshtml",
+              "RelativeDocumentMoniker": "WebApp1byRohanKarmacharya\\Views\\Home\\CreateStudent.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Views\\Home\\CreateStudent.cshtml",
+              "RelativeToolTip": "WebApp1byRohanKarmacharya\\Views\\Home\\CreateStudent.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-01T14:51:34.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyRazorPage.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Views\\Home\\MyRazorPage.cshtml",
+              "RelativeDocumentMoniker": "WebApp1byRohanKarmacharya\\Views\\Home\\MyRazorPage.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Views\\Home\\MyRazorPage.cshtml",
+              "RelativeToolTip": "WebApp1byRohanKarmacharya\\Views\\Home\\MyRazorPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-01T14:50:47.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApp1byRohanKarmacharya\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApp1byRohanKarmacharya\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T14:49:35.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "WebApp1byRohanKarmacharya\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "WebApp1byRohanKarmacharya\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-01T15:04:41.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "WebApp1byRohanKarmacharya\\Models\\Student.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Models\\Student.cs",
+              "RelativeToolTip": "WebApp1byRohanKarmacharya\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T14:48:30.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Program.cs",
+              "RelativeDocumentMoniker": "WebApp1byRohanKarmacharya\\Program.cs",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\Program.cs",
+              "RelativeToolTip": "WebApp1byRohanKarmacharya\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T14:54:17.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WebApp1byRohanKarmacharya",
+              "DocumentMoniker": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj",
+              "RelativeDocumentMoniker": "WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj",
+              "ToolTip": "E:\\RohanNCCLab\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj",
+              "RelativeToolTip": "WebApp1byRohanKarmacharya\\WebApp1byRohanKarmacharya.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-02-01T15:12:17.333Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

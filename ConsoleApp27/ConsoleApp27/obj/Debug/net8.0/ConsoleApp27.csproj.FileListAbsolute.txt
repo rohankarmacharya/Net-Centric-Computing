@@ -1,0 +1,14 @@
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\bin\Debug\net8.0\ConsoleApp27.exe
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\bin\Debug\net8.0\ConsoleApp27.deps.json
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\bin\Debug\net8.0\ConsoleApp27.runtimeconfig.json
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\bin\Debug\net8.0\ConsoleApp27.dll
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\bin\Debug\net8.0\ConsoleApp27.pdb
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\obj\Debug\net8.0\ConsoleApp27.GeneratedMSBuildEditorConfig.editorconfig
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\obj\Debug\net8.0\ConsoleApp27.AssemblyInfoInputs.cache
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\obj\Debug\net8.0\ConsoleApp27.AssemblyInfo.cs
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\obj\Debug\net8.0\ConsoleApp27.csproj.CoreCompileInputs.cache
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\obj\Debug\net8.0\ConsoleApp27.dll
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\obj\Debug\net8.0\refint\ConsoleApp27.dll
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\obj\Debug\net8.0\ConsoleApp27.pdb
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\obj\Debug\net8.0\ConsoleApp27.genruntimeconfig.cache
+E:\RohanNCCLab\ConsoleApp27\ConsoleApp27\obj\Debug\net8.0\ref\ConsoleApp27.dll
